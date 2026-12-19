@@ -1,0 +1,103 @@
+{
+  "base_model": "indobenchmark/indobert-base-p1",
+  "revision": "c2cd0b51ddce6580eb35263b39b0a1e5fb0a39e2",
+  "max_tokens": 384,
+  "min_topic_score": 0.65,
+  "n_annotated": 165,
+  "n_weak": 660,
+  "validation": {
+    "macro_f1": 0.6663998932906496,
+    "accuracy": 0.71875
+  },
+  "validation_per_class": {
+    "ekonomi_umkm": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6666666666666666,
+      "support": 6.0
+    },
+    "kesehatan_masyarakat": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "lingkungan": {
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.5,
+      "support": 3.0
+    },
+    "pariwisata_budaya": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1-score": 0.8888888888888888,
+      "support": 4.0
+    },
+    "pemberdayaan_sosial": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8333333333333334,
+      "support": 6.0
+    },
+    "pendidikan_literasi": {
+      "precision": 0.7,
+      "recall": 1.0,
+      "f1-score": 0.8235294117647058,
+      "support": 7.0
+    },
+    "pertanian_pangan": {
+      "precision": 0.3333333333333333,
+      "recall": 0.25,
+      "f1-score": 0.2857142857142857,
+      "support": 4.0
+    },
+    "accuracy": 0.71875,
+    "macro avg": {
+      "precision": 0.7619047619047619,
+      "recall": 0.6547619047619049,
+      "f1-score": 0.6663998932906496,
+      "support": 32.0
+    },
+    "weighted avg": {
+      "precision": 0.7322916666666666,
+      "recall": 0.71875,
+      "f1-score": 0.6967641223155929,
+      "support": 32.0
+    }
+  },
+  "validation_ids": [
+    "CIM-a022b588fd",
+    "CIM-233901428b",
+    "CIM-0a595a0da6",
+    "CIM-f2b0743483",
+    "CIM-59252b281e",
+    "CIM-0938ac9b08",
+    "CIM-8e9e425e43",
+    "CIM-7df5498416",
+    "CIM-6a80362348",
+    "CIM-9971549b2c",
+    "CIM-640e6298e2",
+    "CIM-9fadc222b4",
+    "CIM-10f6eb3801",
+    "CIM-ac3ca7aee5",
+    "CIM-d3f6732570",
+    "CIM-aba0ff8f01",
+    "CIM-67ca8729be",
+    "CIM-76fdeda7b7",
+    "CIM-bd8f8344c7",
+    "CIM-6b5c096952",
+    "CIM-a3405ab2b1",
+    "CIM-05533be3e1",
+    "CIM-37fbd6861a",
+    "CIM-be3f8c4bf1",
+    "CIM-99191b6be6",
+    "CIM-0831494119",
+    "CIM-95c17f65a5",
+    "CIM-fd9d80ead7",
+    "CIM-914c3513fd",
+    "CIM-0319058656",
+    "CIM-a4db21970c",
+    "CIM-0d3a50ccff"
+  ]
+}
